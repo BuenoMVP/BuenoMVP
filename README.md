@@ -1,5 +1,5 @@
 ### Olá! Eu sou o Marcos Vinícius Bueno Prestes
-Atualmente, estudo Eng. de Software na Universidade Tecnológica Federal do Paraná e procuro desenvolver minhas habilidades técnicas para me tornar um excelente profissional na área de TI.
+Atualmente, Eng. de Software formado pela Universidade Tecnológica Federal do Paraná sempre buscando desenvolver minhas habilidades técnicas para me tornar um excelente profissional na área de TI.
 
 ![Marcos Bueno's GitHub stats](https://github-readme-stats.vercel.app/api?username=BuenoMVP&show_icons=true&theme=tokyonight)
 
